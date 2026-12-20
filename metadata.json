@@ -1,0 +1,6 @@
+{
+  "name": "TALK3D Character Studio",
+  "description": "Interactive 3D stylized character studio inspired by the TALK3D reference guide, featuring 6 character presets, 6 facial emotions, lip-sync animation, and studio rim lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
